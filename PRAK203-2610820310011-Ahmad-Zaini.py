@@ -1,12 +1,8 @@
-a = 9
-b = 6
-x = 10
-y = 7
+import sys
 
-hasil = (a + b) * x / y
+a, b, i, j, x, y = map(float,
+sys.stdin.read().split())
 
-print(f"Variabel a bernilai {a}")
-print(f"Variabel b bernilai {b}")
-print(f"Variabel x bernilai {x}")
-print(f"Variabel y bernilai {y}")
-print(f"Hasil dari a ditambah b dikali x dan dibagi y adalah {hasil:.2f}")
+hasil = (a - b) * (i / j) - (x + y)
+
+print(f"{hasil:.3f}")
